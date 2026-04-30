@@ -1,0 +1,69 @@
+node : Connection failed Mong
+ooseServerSelectionError: 
+Server selection timed out 
+after 30000 ms
+At line:1 char:1
++ node 
+test_mongoose_legacy.js 2>&1 
+| Out-File -Encoding ASCII 
+output3. ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~
+    + CategoryInfo           
+   : NotSpecified: (Connect  
+  ion fail... after 30000    
+ ms:String) [], RemoteExc    
+eption
+    + FullyQualifiedErrorId  
+   : NativeCommandError
+ 
+    at 
+_handleConnectionErrors (C:\U
+sers\HARSH\Downloads\myntra.s
+atyaka.in\node_modules\mongoo
+se\lib\connection.js:1169:11)
+    at 
+NativeConnection.openUri (C:\
+Users\HARSH\Downloads\myntra.
+satyaka.in\node_modules\mongo
+ose\lib\connection.js:1100:11
+) {
+  errorLabelSet: Set(0) {},
+  reason: 
+TopologyDescription {
+    type: 
+'ReplicaSetNoPrimary',
+    servers: Map(0) {},
+    stale: false,
+    compatible: true,
+    heartbeatFrequencyMS: 
+10000,
+    localThresholdMS: 15,
+    setName: 
+'atlas-6vfbmzq-shard-0',
+    maxElectionId: null,
+    maxSetVersion: null,
+    commonWireVersion: 0,
+    logicalSessionTimeoutMinu
+tes: null
+  },
+  code: undefined,
+  cause: TopologyDescription 
+{
+    type: 
+'ReplicaSetNoPrimary',
+    servers: Map(0) {},
+    stale: false,
+    compatible: true,
+    heartbeatFrequencyMS: 
+10000,
+    localThresholdMS: 15,
+    setName: 
+'atlas-6vfbmzq-shard-0',
+    maxElectionId: null,
+    maxSetVersion: null,
+    commonWireVersion: 0,
+    logicalSessionTimeoutMinu
+tes: null
+  }
+}

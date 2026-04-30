@@ -1,0 +1,21 @@
+﻿Using DNS servers: [ '8.8.8.8', '8.8.4.4' ]
+Addresses: [
+  {
+    name: 'ac-6vfbmzq-shard-00-00.ik6boik.mongodb.net',
+    port: 27017,
+    priority: 0,
+    weight: 0
+  },
+  {
+    name: 'ac-6vfbmzq-shard-00-01.ik6boik.mongodb.net',
+    port: 27017,
+    priority: 0,
+    weight: 0
+  },
+  {
+    name: 'ac-6vfbmzq-shard-00-02.ik6boik.mongodb.net',
+    port: 27017,
+    priority: 0,
+    weight: 0
+  }
+]
